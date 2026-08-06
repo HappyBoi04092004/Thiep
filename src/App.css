@@ -1,0 +1,192 @@
+* {
+  font-family: "Lobster", cursive;
+  font-weight: bold;
+  text-align: center;
+}
+
+body {
+  background: linear-gradient(135deg, #ffeef2 0%, #fff0f5 50%, #ffeef2 100%);
+  margin: 0;
+  min-height: 100vh;
+}
+
+.App-body {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.App-text {
+  font-size: calc(18px + 3vmin);
+  font-weight: bold;
+  color: #ff4d6d;
+  margin: 25px 10px;
+  text-shadow: 1px 1px 2px rgba(255, 77, 109, 0.2);
+  transition: color 0.3s ease;
+}
+
+.App-text:hover {
+  color: #c71585;
+}
+
+.App-gif {
+  width: 280px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(255, 182, 193, 0.4);
+  margin-bottom: 15px;
+}
+
+.App-buttons-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-top: 20px;
+  min-height: 120px;
+  width: 100%;
+}
+
+.App-button {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 700;
+  margin: 10px;
+  padding: 14px 28px;
+  font-size: 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 50px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.App-button-yes {
+  background: linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%);
+  color: white;
+  box-shadow: 0 6px 20px rgba(255, 117, 140, 0.4);
+}
+
+.App-button-yes:before {
+  content: "\1F498";
+  font-size: 20px;
+  margin-right: 8px;
+}
+
+.App-button-yes:hover {
+  background: linear-gradient(135deg, #ff4e50 0%, #f9d423 100%);
+  box-shadow: 0 8px 25px rgba(255, 78, 80, 0.5);
+}
+
+.App-button-no {
+  background: linear-gradient(135deg, #bdc3c7 0%, #2c3e50 100%);
+  color: white;
+  box-shadow: 0 4px 15px rgba(44, 62, 80, 0.25);
+}
+
+.App-button-no:before {
+  content: "\1F494";
+  font-size: 20px;
+  margin-right: 8px;
+}
+
+/* Success and Letter Styles */
+.App-success {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
+}
+
+.love-letter-container {
+  perspective: 1000px;
+  margin: 30px auto 20px auto;
+  width: 100%;
+  animation: slideUp 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+.love-letter {
+  background-color: #fffbf5;
+  border: 2px dashed #ff8fa3;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.08), inset 0 0 50px rgba(255, 235, 238, 0.6);
+  transform: rotate(-1deg);
+  position: relative;
+  overflow: hidden;
+}
+
+.love-letter::before {
+  content: '';
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  border: 1px solid rgba(255, 143, 163, 0.2);
+  border-radius: 16px;
+  pointer-events: none;
+}
+
+.love-letter-header h3 {
+  font-family: 'Dancing Script', cursive;
+  color: #ff4d6d;
+  font-size: 34px;
+  margin-top: 0;
+  margin-bottom: 20px;
+  text-align: center;
+  border-bottom: 1px dotted #ff8fa3;
+  padding-bottom: 12px;
+}
+
+.love-letter-body {
+  font-family: 'Quicksand', sans-serif;
+  color: #4f4f4f;
+  font-size: 18px;
+  line-height: 1.8;
+  text-align: left;
+}
+
+.love-letter-body p {
+  text-indent: 24px;
+  margin-bottom: 16px;
+  text-align: justify;
+}
+
+.love-letter-signature {
+  text-align: right !important;
+  font-family: 'Dancing Script', cursive;
+  font-size: 28px;
+  color: #ff4d6d;
+  margin-top: 30px;
+  font-weight: bold;
+}
+
+.App-text-date {
+  font-family: "Quicksand", sans-serif;
+  font-size: 18px;
+  color: #ff8fa3;
+  margin-top: 15px;
+}
+
+.App-text-date:before {
+  content: "\1F495";
+  margin-right: 6px;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px) rotate(2deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(-1deg);
+  }
+}
